@@ -1,6 +1,12 @@
 [mgr]
 ratio = [0, 4, 3]
 
+[[mgr.prepend_keymap]]
+on   = "?"
+run  = "help"
+desc = "Open help menu"
+
+
 [plugin]
 
 prepend_previewers = [
@@ -16,3 +22,4 @@ prepend_previewers = [
     { url = "*.toml", run = "bat" },
     { url = "*.json", run = "bat" },
 ]
+

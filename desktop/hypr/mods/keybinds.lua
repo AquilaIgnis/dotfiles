@@ -4,6 +4,7 @@
 
 local mainMod = "SUPER"
 local terminal = "wezterm"
+local terminal2 = "ghostty"
 local fileManager = "nemo"
 local menu = "~/.config/rofi/rofimenu/launcher.sh"
 local apps = "~/.config/rofi/apps/apps.sh"
@@ -13,7 +14,7 @@ local monitorConstrain = require("mods/mouseConstrain")
 
 -- App launchers
 hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(terminal))
-hl.bind(mainMod .. " + T", hl.dsp.exec_cmd("alacritty"))
+hl.bind(mainMod .. " + T", hl.dsp.exec_cmd(terminal2))
 hl.bind(mainMod .. " + Q", hl.dsp.window.close())
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
 hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))

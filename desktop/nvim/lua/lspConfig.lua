@@ -172,15 +172,6 @@ vim.api.nvim_create_autocmd("LspAttach", {
 
 vim.lsp.enable("ruff")
 
---------- django experimental
-vim.lsp.config("djls", {
-	cmd = { "djls", "serve" },
-	filetypes = { "htmldjango", "html", "python" },
-	root_markers = { "manage.py" },
-})
-
-vim.lsp.enable("djls")
-
 -------------- LUA
 vim.lsp.config("lua_ls", {
 	capabilities = capabilities,

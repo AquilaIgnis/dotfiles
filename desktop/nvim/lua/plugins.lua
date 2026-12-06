@@ -19,14 +19,6 @@ local plugins = {
 
 	{ "neovim/nvim-lspconfig" },
 
-	-- mine
-	{
-		"acidburnmonkey/ruffer",
-		config = function()
-			require("ruffer").setup()
-		end,
-	},
-
 	-- Terminal floating window
 	{ "voldikss/vim-floaterm" },
 

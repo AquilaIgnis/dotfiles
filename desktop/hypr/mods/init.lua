@@ -25,6 +25,9 @@ hl.on("hyprland.start", function()
 		"dbus-update-activation-environment --systemd WAYLAND_DISPLAY XDG_CURRENT_DESKTOP XDG_SESSION_DESKTOP XDG_SESSION_TYPE"
 	)
 	hl.exec_cmd("systemctl --user start hyprland-session.target")
+
+	-- openrgb
+	hl.exec_cmd("flatpak run org.openrgb.OpenRGB -p azure")
 end)
 
 -------------------
