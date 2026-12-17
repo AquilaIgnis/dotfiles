@@ -43,6 +43,8 @@ text/html=net.waterfox.waterfox.desktop
 text/x-chdr=org.gnome.TextEditor.desktop
 video/mpeg=mpv.desktop
 video/quicktime=mpv.desktop
+image/avif=org.gnome.Loupe.desktop
+application/zip=org.gnome.FileRoller.desktop
 
 [Added Associations]
 x-scheme-handler/terminal=org.wezfurlong.wezterm.desktop;
@@ -79,3 +81,5 @@ application/xml=org.gnome.TextEditor.desktop;
 text/x-chdr=org.gnome.TextEditor.desktop;
 video/mpeg=mpv.desktop;
 video/quicktime=mpv.desktop;
+image/avif=org.gnome.Loupe.desktop;
+application/zip=ai.storyteller.photocraft.desktop;org.gnome.FileRoller.desktop;
